@@ -1,0 +1,9 @@
+tensorflow==2.x.x
+opencv-python
+numpy
+matplotlib
+seaborn
+scikit-learn
+pillow
+scipy
+deepface
